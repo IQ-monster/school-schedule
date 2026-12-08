@@ -76,42 +76,33 @@ def main():
     
     if weekday not in SHEET_IDS:
         day_name_ru = {5: 'Суббота', 6: 'Воскресенье'}.get(weekday, 'Выходной')
-        result = [{
+        result = {
             'date': target_date.strftime('%d.%m.%Y'),
             'day_name': day_name_ru,
             'is_weekend': 'true',
             'is_tomorrow': 'true' if is_tomorrow else 'false',
             'message': f'Завтра {day_name_ru} 🎉' if is_tomorrow else 'Сегодня выходной 🎉',
-            'number': '',
-            'subject': '',
-            'room': '',
-            'time': '',
-        }]
+            'lessons': [],
+        }
     else:
         resp = requests.get(build_url(SHEET_IDS[weekday]))
         resp.raise_for_status()
         rows = list(csv.reader(io.StringIO(resp.text)))
         date, lessons = extract_lessons(rows)
-        
-        result = []
-        for lesson in lessons:
-            result.append({
-                'date': date,
-                'day_name': '',
-                'is_weekend': 'false',
-                'is_tomorrow': 'true' if is_tomorrow else 'false',
-                'message': '',
-                'number': lesson['number'],
-                'subject': lesson['subject'],
-                'room': lesson['room'],
-                'time': lesson['time'],
-            })
+        result = {
+            'date': date,
+            'day_name': '',
+            'is_weekend': 'false',
+            'is_tomorrow': 'true' if is_tomorrow else 'false',
+            'message': '',
+            'lessons': lessons,
+        }
     
     with open('schedule.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     
     status = "завтра" if is_tomorrow else "сегодня"
-    print(f"OK: расписание на {status} | уроков: {len(result)}")
+    print(f"OK: расписание на {status} | уроков: {len(result['lessons'])}")
 
 if __name__ == '__main__':
     main()
