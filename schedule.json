@@ -1,56 +1,54 @@
-{
-  "date": "среда 9 декабря 2026 года",
-  "day_name": "",
-  "is_weekend": "false",
-  "is_tomorrow": "true",
-  "message": "",
-  "lesson_count": "12",
-  "lesson_1_number": "1",
-  "lesson_1_subject": "англ",
-  "lesson_1_room": "206",
-  "lesson_1_time": "8.00-8.40",
-  "lesson_2_number": "2",
-  "lesson_2_subject": "англ",
-  "lesson_2_room": "206",
-  "lesson_2_time": "8.50-9.30",
-  "lesson_3_number": "3",
-  "lesson_3_subject": "общест",
-  "lesson_3_room": "207",
-  "lesson_3_time": "9.50-10.30",
-  "lesson_4_number": "4",
-  "lesson_4_subject": "русск",
-  "lesson_4_room": "307",
-  "lesson_4_time": "10.50-11.30",
-  "lesson_5_number": "5",
-  "lesson_5_subject": "литер",
-  "lesson_5_room": "307",
-  "lesson_5_time": "11.50-12.30",
-  "lesson_6_number": "",
-  "lesson_6_subject": "8б",
-  "lesson_6_room": "",
-  "lesson_6_time": "2 сме",
-  "lesson_7_number": "0",
-  "lesson_7_subject": "физика",
-  "lesson_7_room": "202",
-  "lesson_7_time": "13.10-13.50",
-  "lesson_8_number": "1",
-  "lesson_8_subject": "физкул",
-  "lesson_8_room": "",
-  "lesson_8_time": "13.50-14.30",
-  "lesson_9_number": "2",
-  "lesson_9_subject": "химия",
-  "lesson_9_room": "209",
-  "lesson_9_time": "14.50-15.30",
-  "lesson_10_number": "3",
-  "lesson_10_subject": "ОБЗР",
-  "lesson_10_room": "207",
-  "lesson_10_time": "15.50-16.30",
-  "lesson_11_number": "4",
-  "lesson_11_subject": "история",
-  "lesson_11_room": "311",
-  "lesson_11_time": "16.40-17.20",
-  "lesson_12_number": "5",
-  "lesson_12_subject": "русск",
-  "lesson_12_room": "307",
-  "lesson_12_time": "17.30-18.10"
-}
+[
+  {
+    "type": "header",
+    "text": "На завтра: среда 9 декабря 2026 года"
+  },
+  {
+    "type": "lesson",
+    "text": "1. англ • каб. 206 • 8.00-8.40"
+  },
+  {
+    "type": "lesson",
+    "text": "2. англ • каб. 206 • 8.50-9.30"
+  },
+  {
+    "type": "lesson",
+    "text": "3. общест • каб. 207 • 9.50-10.30"
+  },
+  {
+    "type": "lesson",
+    "text": "4. русск • каб. 307 • 10.50-11.30"
+  },
+  {
+    "type": "lesson",
+    "text": "5. литер • каб. 307 • 11.50-12.30"
+  },
+  {
+    "type": "lesson",
+    "text": ". 8б • каб.  • 2 сме"
+  },
+  {
+    "type": "lesson",
+    "text": "0. физика • каб. 202 • 13.10-13.50"
+  },
+  {
+    "type": "lesson",
+    "text": "1. физкул • каб.  • 13.50-14.30"
+  },
+  {
+    "type": "lesson",
+    "text": "2. химия • каб. 209 • 14.50-15.30"
+  },
+  {
+    "type": "lesson",
+    "text": "3. ОБЗР • каб. 207 • 15.50-16.30"
+  },
+  {
+    "type": "lesson",
+    "text": "4. история • каб. 311 • 16.40-17.20"
+  },
+  {
+    "type": "lesson",
+    "text": "5. русск • каб. 307 • 17.30-18.10"
+  }
+]
