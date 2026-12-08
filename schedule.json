@@ -4,90 +4,53 @@
   "is_weekend": "false",
   "is_tomorrow": "true",
   "message": "",
-  "lessons": [
-    {
-      "subject": "англ",
-      "room": "206",
-      "teacher": "Муравьева/ 204 Петрова",
-      "number": "1",
-      "time": "8.00-8.40"
-    },
-    {
-      "subject": "англ",
-      "room": "206",
-      "teacher": "Муравьева/ 204 Петрова",
-      "number": "2",
-      "time": "8.50-9.30"
-    },
-    {
-      "subject": "общест",
-      "room": "207",
-      "teacher": "Масакова",
-      "number": "3",
-      "time": "9.50-10.30"
-    },
-    {
-      "subject": "русск",
-      "room": "307",
-      "teacher": "Самоловова",
-      "number": "4",
-      "time": "10.50-11.30"
-    },
-    {
-      "subject": "литер",
-      "room": "307",
-      "teacher": "Самоловова",
-      "number": "5",
-      "time": "11.50-12.30"
-    },
-    {
-      "subject": "8б",
-      "room": "",
-      "teacher": "",
-      "number": "",
-      "time": "2 сме"
-    },
-    {
-      "subject": "физика",
-      "room": "202",
-      "teacher": "Мешалкина",
-      "number": "0",
-      "time": "13.10-13.50"
-    },
-    {
-      "subject": "физкул",
-      "room": "",
-      "teacher": "Грибанова",
-      "number": "1",
-      "time": "13.50-14.30"
-    },
-    {
-      "subject": "химия",
-      "room": "209",
-      "teacher": "Ожегова",
-      "number": "2",
-      "time": "14.50-15.30"
-    },
-    {
-      "subject": "ОБЗР",
-      "room": "207",
-      "teacher": "Боброва",
-      "number": "3",
-      "time": "15.50-16.30"
-    },
-    {
-      "subject": "история",
-      "room": "311",
-      "teacher": "Комарова",
-      "number": "4",
-      "time": "16.40-17.20"
-    },
-    {
-      "subject": "русск",
-      "room": "307",
-      "teacher": "Самоловова",
-      "number": "5",
-      "time": "17.30-18.10"
-    }
-  ]
+  "lesson_count": "12",
+  "lesson_1_number": "1",
+  "lesson_1_subject": "англ",
+  "lesson_1_room": "206",
+  "lesson_1_time": "8.00-8.40",
+  "lesson_2_number": "2",
+  "lesson_2_subject": "англ",
+  "lesson_2_room": "206",
+  "lesson_2_time": "8.50-9.30",
+  "lesson_3_number": "3",
+  "lesson_3_subject": "общест",
+  "lesson_3_room": "207",
+  "lesson_3_time": "9.50-10.30",
+  "lesson_4_number": "4",
+  "lesson_4_subject": "русск",
+  "lesson_4_room": "307",
+  "lesson_4_time": "10.50-11.30",
+  "lesson_5_number": "5",
+  "lesson_5_subject": "литер",
+  "lesson_5_room": "307",
+  "lesson_5_time": "11.50-12.30",
+  "lesson_6_number": "",
+  "lesson_6_subject": "8б",
+  "lesson_6_room": "",
+  "lesson_6_time": "2 сме",
+  "lesson_7_number": "0",
+  "lesson_7_subject": "физика",
+  "lesson_7_room": "202",
+  "lesson_7_time": "13.10-13.50",
+  "lesson_8_number": "1",
+  "lesson_8_subject": "физкул",
+  "lesson_8_room": "",
+  "lesson_8_time": "13.50-14.30",
+  "lesson_9_number": "2",
+  "lesson_9_subject": "химия",
+  "lesson_9_room": "209",
+  "lesson_9_time": "14.50-15.30",
+  "lesson_10_number": "3",
+  "lesson_10_subject": "ОБЗР",
+  "lesson_10_room": "207",
+  "lesson_10_time": "15.50-16.30",
+  "lesson_11_number": "4",
+  "lesson_11_subject": "история",
+  "lesson_11_room": "311",
+  "lesson_11_time": "16.40-17.20",
+  "lesson_12_number": "5",
+  "lesson_12_subject": "русск",
+  "lesson_12_room": "307",
+  "lesson_12_time": "17.30-18.10"
 }
