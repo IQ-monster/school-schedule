@@ -6,7 +6,6 @@ import re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-# Ссылки на таблицы по дням недели (0=Пн ... 4=Пт)
 SHEET_IDS = {
     0: '1VofWY1vYGFHP-KGirs-0C84YOACDfp_rWkhJJP3Hpls',
     1: '16a3BJvbLhm6NrzutUCxc7XpSODV2LY9RtpcHafNtQlo',
@@ -77,36 +76,42 @@ def main():
     
     if weekday not in SHEET_IDS:
         day_name_ru = {5: 'Суббота', 6: 'Воскресенье'}.get(weekday, 'Выходной')
-        result = {
+        result = [{
             'date': target_date.strftime('%d.%m.%Y'),
             'day_name': day_name_ru,
-            'is_weekend': True,
-            'is_tomorrow': is_tomorrow,
+            'is_weekend': 'true',
+            'is_tomorrow': 'true' if is_tomorrow else 'false',
             'message': f'Завтра {day_name_ru} 🎉' if is_tomorrow else 'Сегодня выходной 🎉',
-            'lessons': [],
-        }
+            'number': '',
+            'subject': '',
+            'room': '',
+            'time': '',
+        }]
     else:
         resp = requests.get(build_url(SHEET_IDS[weekday]))
         resp.raise_for_status()
         rows = list(csv.reader(io.StringIO(resp.text)))
         date, lessons = extract_lessons(rows)
-        result = {
-            'date': date,
-            'day_name': '',
-            'is_weekend': False,
-            'is_tomorrow': is_tomorrow,
-            'message': '',
-            'lessons': lessons,
-        }
+        
+        result = []
+        for lesson in lessons:
+            result.append({
+                'date': date,
+                'day_name': '',
+                'is_weekend': 'false',
+                'is_tomorrow': 'true' if is_tomorrow else 'false',
+                'message': '',
+                'number': lesson['number'],
+                'subject': lesson['subject'],
+                'room': lesson['room'],
+                'time': lesson['time'],
+            })
     
     with open('schedule.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     
     status = "завтра" if is_tomorrow else "сегодня"
-    print(f"OK: расписание на {status} | уроков: {len(result['lessons'])}")
-
-if __name__ == '__main__':
-    main()
+    print(f"OK: расписание на {status} | уроков: {len(result)}")
 
 if __name__ == '__main__':
     main()
