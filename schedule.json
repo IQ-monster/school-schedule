@@ -1,49 +1,93 @@
 {
-  "date": "вторник 8 декабря 2026 года",
+  "date": "среда 9 декабря 2026 года",
   "day_name": "",
   "is_weekend": false,
-  "is_tomorrow": false,
+  "is_tomorrow": true,
   "message": "",
   "lessons": [
     {
-      "subject": "химия",
-      "room": "209",
-      "teacher": "Ожегова",
+      "subject": "англ",
+      "room": "206",
+      "teacher": "Муравьева/ 204 Петрова",
       "number": "1",
       "time": "8.00-8.40"
     },
     {
-      "subject": "алгеб",
-      "room": "211",
-      "teacher": "Пашкова",
+      "subject": "англ",
+      "room": "206",
+      "teacher": "Муравьева/ 204 Петрова",
       "number": "2",
       "time": "8.50-9.30"
     },
     {
-      "subject": "ОБЗР",
-      "room": "310",
-      "teacher": "Боброва",
+      "subject": "общест",
+      "room": "207",
+      "teacher": "Масакова",
       "number": "3",
       "time": "9.50-10.30"
     },
     {
-      "subject": "общест",
-      "room": "102",
-      "teacher": "Масакова",
+      "subject": "русск",
+      "room": "307",
+      "teacher": "Самоловова",
       "number": "4",
       "time": "10.50-11.30"
     },
     {
-      "subject": "физкулт",
-      "room": "",
-      "teacher": "Абрамов",
+      "subject": "литер",
+      "room": "307",
+      "teacher": "Самоловова",
       "number": "5",
       "time": "11.50-12.30"
     },
     {
-      "subject": "геомет",
-      "room": "211",
-      "teacher": "Пашкова",
-      "number": "6",
-      "time": "12.40-13.20"
+      "subject": "8б",
+      "room": "",
+      "teacher": "",
+      "number": "",
+      "time": "2 сме"
+    },
+    {
+      "subject": "физика",
+      "room": "202",
+      "teacher": "Мешалкина",
+      "number": "0",
+      "time": "13.10-13.50"
+    },
+    {
+      "subject": "физкул",
+      "room": "",
+      "teacher": "Грибанова",
+      "number": "1",
+      "time": "13.50-14.30"
+    },
+    {
+      "subject": "химия",
+      "room": "209",
+      "teacher": "Ожегова",
+      "number": "2",
+      "time": "14.50-15.30"
+    },
+    {
+      "subject": "ОБЗР",
+      "room": "207",
+      "teacher": "Боброва",
+      "number": "3",
+      "time": "15.50-16.30"
+    },
+    {
+      "subject": "история",
+      "room": "311",
+      "teacher": "Комарова",
+      "number": "4",
+      "time": "16.40-17.20"
+    },
+    {
+      "subject": "русск",
+      "room": "307",
+      "teacher": "Самоловова",
+      "number": "5",
+      "time": "17.30-18.10"
     }
+  ]
+}
