@@ -4,7 +4,7 @@ import json
 import io
 
 # ВСТАВЬ СЮДА ССЫЛКУ ИЗ ШАГА 1
-SHEET_URL = "ВСТАВЬ_СЮДА_СВОЮ_ССЫЛКУ_НА_CSV"
+SHEET_URL = "https://docs.google.com/spreadsheets/d/1cHJdyoYvdI5RQAXeW3QCF5clT3MrhAVwnCIJJVQ-R1I/export?format=csv"
 
 def main():
     # Забираем данные из Google Таблицы
