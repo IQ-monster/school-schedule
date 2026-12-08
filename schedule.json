@@ -3,25 +3,36 @@
   "is_weekend": "false",
   "is_tomorrow": "true",
   "message": "",
-  "lesson_count": "5",
-  "lesson_1_number": "1",
-  "lesson_1_subject": "англ",
-  "lesson_1_room": "206",
-  "lesson_1_time": "8.00-8.40",
-  "lesson_2_number": "2",
-  "lesson_2_subject": "англ",
-  "lesson_2_room": "206",
-  "lesson_2_time": "8.50-9.30",
-  "lesson_3_number": "3",
-  "lesson_3_subject": "общест",
-  "lesson_3_room": "207",
-  "lesson_3_time": "9.50-10.30",
-  "lesson_4_number": "4",
-  "lesson_4_subject": "русск",
-  "lesson_4_room": "307",
-  "lesson_4_time": "10.50-11.30",
-  "lesson_5_number": "5",
-  "lesson_5_subject": "литер",
-  "lesson_5_room": "307",
-  "lesson_5_time": "11.50-12.30"
+  "lessons": [
+    {
+      "number": "1",
+      "subject": "англ",
+      "room": "206",
+      "time": "8.00-8.40"
+    },
+    {
+      "number": "2",
+      "subject": "англ",
+      "room": "206",
+      "time": "8.50-9.30"
+    },
+    {
+      "number": "3",
+      "subject": "общест",
+      "room": "207",
+      "time": "9.50-10.30"
+    },
+    {
+      "number": "4",
+      "subject": "русск",
+      "room": "307",
+      "time": "10.50-11.30"
+    },
+    {
+      "number": "5",
+      "subject": "литер",
+      "room": "307",
+      "time": "11.50-12.30"
+    }
+  ]
 }
