@@ -82,7 +82,7 @@ def main():
             'is_weekend': 'true',
             'is_tomorrow': 'true' if is_tomorrow else 'false',
             'message': f'Завтра {day_name_ru} 🎉' if is_tomorrow else 'Сегодня выходной 🎉',
-            'lessons': [],
+            'lesson_count': '0',
         }
     else:
         resp = requests.get(build_url(SHEET_IDS[weekday]))
@@ -95,14 +95,20 @@ def main():
             'is_weekend': 'false',
             'is_tomorrow': 'true' if is_tomorrow else 'false',
             'message': '',
-            'lessons': lessons,
+            'lesson_count': str(len(lessons)),
         }
+        # Добавляем каждый урок как отдельный ключ
+        for i, lesson in enumerate(lessons, 1):
+            result[f'lesson_{i}_number'] = lesson['number']
+            result[f'lesson_{i}_subject'] = lesson['subject']
+            result[f'lesson_{i}_room'] = lesson['room']
+            result[f'lesson_{i}_time'] = lesson['time']
     
     with open('schedule.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     
     status = "завтра" if is_tomorrow else "сегодня"
-    print(f"OK: расписание на {status} | уроков: {len(result['lessons'])}")
+    print(f"OK: расписание на {status} | уроков: {len(result) - 6}")
 
 if __name__ == '__main__':
     main()
