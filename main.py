@@ -1,8 +1,4 @@
-import requests
-import csv
-import json
-import io
-import re
+import requests, csv, json, io, re
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -13,99 +9,60 @@ SHEET_IDS = {
     3: '1xSsWrXRtkI22AmsCN8BGro-aJQuoQXb0C3mPGIeBlzY',
     4: '1OsxZ-wXKNwZzb9SYNsoboAWiYS0fp9QlM89ZoP6WA24',
 }
-
 MY_CLASS = '10 и'
 TZ = ZoneInfo('Asia/Yekaterinburg')
 SWITCH_HOUR = 17
 
-def build_url(sheet_id):
-    return f'https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=csv'
-
 def parse_lesson(raw):
     raw = raw.strip()
-    if not raw:
-        return None
-    parts = raw.split()
-    subject = parts[0]
-    if subject.isdigit() and len(parts) > 1:
-        subject = parts[1]
-    room, teacher = '', ''
+    if not raw: return None
+    parts = raw.split(); subject = parts[0]
+    if subject.isdigit() and len(parts) > 1: subject = parts[1]
     m = re.search(r'\b(\d{3})\b', raw)
-    if m:
-        room = m.group(1)
-        teacher = raw[m.end():].strip()
-    else:
-        teacher = ' '.join(parts[1:])
-    return {'subject': subject, 'room': room, 'teacher': teacher}
+    room = m.group(1) if m else ''
+    return {'subject': subject, 'room': room}
 
-def extract_lessons(rows):
-    date = rows[0][0].strip() if rows and rows[0] else ''
-    header_index, class_col = None, None
+def extract(rows):
+    hi = ci = None
     for i, row in enumerate(rows):
-        if MY_CLASS in row:
-            header_index, class_col = i, row.index(MY_CLASS)
-            break
-    if header_index is None:
-        return date, []
-    
-    lessons = []
-    for row in rows[header_index + 1:]:
-        if len(row) <= class_col:
-            continue
-        raw_lesson = row[class_col]
-        if not raw_lesson or not raw_lesson.strip():
-            continue
-        lesson = parse_lesson(raw_lesson)
-        if lesson:
-            lesson['number'] = row[0].strip() if row[0] else ''
-            lesson['time'] = row[1].strip() if len(row) > 1 else ''
-            lessons.append(lesson)
-    return date, lessons
+        if MY_CLASS in row: hi, ci = i, row.index(MY_CLASS); break
+    if hi is None: return []
+    out = []
+    for row in rows[hi+1:]:
+        if len(row) <= ci: continue
+        ls = parse_lesson(row[ci])
+        if ls:
+            ls['number'] = row[0].strip(); ls['time'] = row[1].strip() if len(row) > 1 else ''
+            out.append(ls)
+    return out
+
+def row_text(ls):
+    return f"{ls['number']}. {ls['subject']}" + (f" каб. {ls['room']}" if ls['room'] else '') + (f" {ls['time']}" if ls['time'] else '')
+
+def build(lessons):
+    update = {
+        'interval': 7200,
+    }
+    rows = []
+    for i, ls in enumerate(lessons):
+        r = {}
+        r['text'] = row_text(ls)
+        rows.append(r)
+    return {'update': update, 'rows': rows}
 
 def main():
     now = datetime.now(TZ)
-    
-    if now.hour >= SWITCH_HOUR:
-        target_date = now + timedelta(days=1)
-        is_tomorrow = True
+    target = now + timedelta(days=1) if now.hour >= SWITCH_HOUR else now
+    wd = target.weekday()
+    if wd not in SHEET_IDS:
+        result = build([])
     else:
-        target_date = now
-        is_tomorrow = False
-    
-    weekday = target_date.weekday()
-    
-    result = []
-    
-    if weekday not in SHEET_IDS:
-        day_name_ru = {5: 'Суббота', 6: 'Воскресенье'}.get(weekday, 'Выходной')
-        result.append({
-            'type': 'header',
-            'text': f'Завтра {day_name_ru} 🎉' if is_tomorrow else 'Сегодня выходной 🎉',
-        })
-    else:
-        resp = requests.get(build_url(SHEET_IDS[weekday]))
-        resp.raise_for_status()
-        rows = list(csv.reader(io.StringIO(resp.text)))
-        date, lessons = extract_lessons(rows)
-        
-        # Первая строка — заголовок с датой
-        result.append({
-            'type': 'header',
-            'text': f'{"На завтра:" if is_tomorrow else "На сегодня:"} {date}',
-        })
-        
-        # Остальные строки — уроки
-        for lesson in lessons:
-            result.append({
-                'type': 'lesson',
-                'text': f'{lesson["number"]}. {lesson["subject"]} • каб. {lesson["room"]} • {lesson["time"]}',
-            })
-    
+        url = f'https://docs.google.com/spreadsheets/d/{SHEET_IDS[wd]}/export?format=csv'
+        rows = list(csv.reader(io.StringIO(requests.get(url).text)))
+        result = build(extract(rows))
     with open('schedule.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-    
-    status = "завтра" if is_tomorrow else "сегодня"
-    print(f"OK: расписание на {status} | строк: {len(result)}")
+    print('OK')
 
 if __name__ == '__main__':
     main()
