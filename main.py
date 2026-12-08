@@ -74,41 +74,38 @@ def main():
     
     weekday = target_date.weekday()
     
+    result = []
+    
     if weekday not in SHEET_IDS:
         day_name_ru = {5: 'Суббота', 6: 'Воскресенье'}.get(weekday, 'Выходной')
-        result = {
-            'date': target_date.strftime('%d.%m.%Y'),
-            'day_name': day_name_ru,
-            'is_weekend': 'true',
-            'is_tomorrow': 'true' if is_tomorrow else 'false',
-            'message': f'Завтра {day_name_ru} 🎉' if is_tomorrow else 'Сегодня выходной 🎉',
-            'lesson_count': '0',
-        }
+        result.append({
+            'type': 'header',
+            'text': f'Завтра {day_name_ru} 🎉' if is_tomorrow else 'Сегодня выходной 🎉',
+        })
     else:
         resp = requests.get(build_url(SHEET_IDS[weekday]))
         resp.raise_for_status()
         rows = list(csv.reader(io.StringIO(resp.text)))
         date, lessons = extract_lessons(rows)
-        result = {
-            'date': date,
-            'day_name': '',
-            'is_weekend': 'false',
-            'is_tomorrow': 'true' if is_tomorrow else 'false',
-            'message': '',
-            'lesson_count': str(len(lessons)),
-        }
-        # Добавляем каждый урок как отдельный ключ
-        for i, lesson in enumerate(lessons, 1):
-            result[f'lesson_{i}_number'] = lesson['number']
-            result[f'lesson_{i}_subject'] = lesson['subject']
-            result[f'lesson_{i}_room'] = lesson['room']
-            result[f'lesson_{i}_time'] = lesson['time']
+        
+        # Первая строка — заголовок с датой
+        result.append({
+            'type': 'header',
+            'text': f'{"На завтра:" if is_tomorrow else "На сегодня:"} {date}',
+        })
+        
+        # Остальные строки — уроки
+        for lesson in lessons:
+            result.append({
+                'type': 'lesson',
+                'text': f'{lesson["number"]}. {lesson["subject"]} • каб. {lesson["room"]} • {lesson["time"]}',
+            })
     
     with open('schedule.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     
     status = "завтра" if is_tomorrow else "сегодня"
-    print(f"OK: расписание на {status} | уроков: {len(result) - 6}")
+    print(f"OK: расписание на {status} | строк: {len(result)}")
 
 if __name__ == '__main__':
     main()
