@@ -1,93 +1,134 @@
-{
-  "date": "среда 9 декабря 2026 года",
-  "day_name": "",
-  "is_weekend": false,
-  "is_tomorrow": true,
-  "message": "",
-  "lessons": [
-    {
-      "subject": "англ",
-      "room": "206",
-      "teacher": "Муравьева/ 204 Петрова",
-      "number": "1",
-      "time": "8.00-8.40"
-    },
-    {
-      "subject": "англ",
-      "room": "206",
-      "teacher": "Муравьева/ 204 Петрова",
-      "number": "2",
-      "time": "8.50-9.30"
-    },
-    {
-      "subject": "общест",
-      "room": "207",
-      "teacher": "Масакова",
-      "number": "3",
-      "time": "9.50-10.30"
-    },
-    {
-      "subject": "русск",
-      "room": "307",
-      "teacher": "Самоловова",
-      "number": "4",
-      "time": "10.50-11.30"
-    },
-    {
-      "subject": "литер",
-      "room": "307",
-      "teacher": "Самоловова",
-      "number": "5",
-      "time": "11.50-12.30"
-    },
-    {
-      "subject": "8б",
-      "room": "",
-      "teacher": "",
-      "number": "",
-      "time": "2 сме"
-    },
-    {
-      "subject": "физика",
-      "room": "202",
-      "teacher": "Мешалкина",
-      "number": "0",
-      "time": "13.10-13.50"
-    },
-    {
-      "subject": "физкул",
-      "room": "",
-      "teacher": "Грибанова",
-      "number": "1",
-      "time": "13.50-14.30"
-    },
-    {
-      "subject": "химия",
-      "room": "209",
-      "teacher": "Ожегова",
-      "number": "2",
-      "time": "14.50-15.30"
-    },
-    {
-      "subject": "ОБЗР",
-      "room": "207",
-      "teacher": "Боброва",
-      "number": "3",
-      "time": "15.50-16.30"
-    },
-    {
-      "subject": "история",
-      "room": "311",
-      "teacher": "Комарова",
-      "number": "4",
-      "time": "16.40-17.20"
-    },
-    {
-      "subject": "русск",
-      "room": "307",
-      "teacher": "Самоловова",
-      "number": "5",
-      "time": "17.30-18.10"
-    }
-  ]
-}
+[
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "1",
+    "subject": "англ",
+    "room": "206",
+    "time": "8.00-8.40"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "2",
+    "subject": "англ",
+    "room": "206",
+    "time": "8.50-9.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "3",
+    "subject": "общест",
+    "room": "207",
+    "time": "9.50-10.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "4",
+    "subject": "русск",
+    "room": "307",
+    "time": "10.50-11.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "5",
+    "subject": "литер",
+    "room": "307",
+    "time": "11.50-12.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "",
+    "subject": "8б",
+    "room": "",
+    "time": "2 сме"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "0",
+    "subject": "физика",
+    "room": "202",
+    "time": "13.10-13.50"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "1",
+    "subject": "физкул",
+    "room": "",
+    "time": "13.50-14.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "2",
+    "subject": "химия",
+    "room": "209",
+    "time": "14.50-15.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "3",
+    "subject": "ОБЗР",
+    "room": "207",
+    "time": "15.50-16.30"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "4",
+    "subject": "история",
+    "room": "311",
+    "time": "16.40-17.20"
+  },
+  {
+    "date": "среда 9 декабря 2026 года",
+    "day_name": "",
+    "is_weekend": "false",
+    "is_tomorrow": "true",
+    "message": "",
+    "number": "5",
+    "subject": "русск",
+    "room": "307",
+    "time": "17.30-18.10"
+  }
+]
