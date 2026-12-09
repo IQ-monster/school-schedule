@@ -40,15 +40,11 @@ def row_text(ls):
     return f"{ls['number']}. {ls['subject']}" + (f" каб. {ls['room']}" if ls['room'] else '') + (f" {ls['time']}" if ls['time'] else '')
 
 def build(lessons):
-    update = {
-        'interval': 7200,
-    }
-    rows = []
-    for i, ls in enumerate(lessons):
-        r = {}
-        r['text'] = row_text(ls)
-        rows.append(r)
-    return {'update': update, 'rows': rows}
+    o = {'date': 'расписание 10 и', 'lesson_count': str(len(lessons))}
+    for i, l in enumerate(lessons, 1):
+        o[f'lesson_{i}_number'] = l['number']; o[f'lesson_{i}_subject'] = l['subject']
+        o[f'lesson_{i}_room'] = l['room']; o[f'lesson_{i}_time'] = l['time']
+    return o
 
 def main():
     now = datetime.now(TZ)
@@ -63,6 +59,9 @@ def main():
     with open('schedule.json', 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     print('OK')
+
+if __name__ == '__main__':
+    main()
 
 if __name__ == '__main__':
     main()
