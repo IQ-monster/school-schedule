@@ -11,7 +11,7 @@ SHEET_IDS = {
 }
 MY_CLASS = '10 и'
 TZ = ZoneInfo('Asia/Yekaterinburg')
-SWITCH_HOUR = 17
+SWITCH_HOUR = 15
 
 def parse_lesson(raw):
     raw = raw.strip()
