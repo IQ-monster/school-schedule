@@ -17,7 +17,7 @@ SHEET_IDS = {
 
 MY_CLASS = '10 и'
 TZ = ZoneInfo('Asia/Yekaterinburg')
-SWITCH_HOUR = 17
+SWITCH_HOUR = 15
 
 MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня',
           'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря']
