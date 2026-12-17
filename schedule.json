@@ -3,10 +3,10 @@
   "date_iso": "2026-12-18",
   "day_name": "пятница",
   "class": "10 и",
-  "is_tomorrow": true,
+  "is_tomorrow": false,
   "is_weekend": false,
   "message": "",
-  "updated": "23:25",
+  "updated": "01:24",
   "lessons": [
     {
       "number": "1",
