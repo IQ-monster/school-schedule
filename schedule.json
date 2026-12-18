@@ -1,76 +1,12 @@
 {
-  "date": "пятница 18 декабря 2026 года",
-  "date_iso": "2026-12-18",
-  "day_name": "пятница",
+  "date": "суббота 19 декабря 2026 года",
+  "date_iso": "2026-12-19",
+  "day_name": "суббота",
   "class": "10 и",
-  "is_tomorrow": false,
-  "is_weekend": false,
-  "message": "",
-  "updated": "13:37",
-  "lessons": [
-    {
-      "number": "1",
-      "subject": "информат",
-      "room": "203 / 306",
-      "teacher": "информат / Агеев",
-      "raw": "информат203 Киреев/ 306 Агеев",
-      "remote": false,
-      "time": "8.00-8.340"
-    },
-    {
-      "number": "2",
-      "subject": "информат",
-      "room": "203 / 306",
-      "teacher": "Киреев",
-      "raw": "информат 203 Киреев 306 Агеев",
-      "remote": false,
-      "time": "8.50-9.30"
-    },
-    {
-      "number": "3",
-      "subject": "геом",
-      "room": "",
-      "teacher": "ДПашкова",
-      "raw": "геом (Д)Пашкова",
-      "remote": true,
-      "time": "9.50-10.30"
-    },
-    {
-      "number": "4",
-      "subject": "литер",
-      "room": "",
-      "teacher": "Д",
-      "raw": "литер (Д) Самоловова",
-      "remote": true,
-      "time": "10.50-11.30"
-    },
-    {
-      "number": "5",
-      "subject": "история",
-      "room": "",
-      "teacher": "Д",
-      "raw": "история (Д) Масакова",
-      "remote": true,
-      "time": "11.50-12.30"
-    },
-    {
-      "number": "6",
-      "subject": "геогр",
-      "room": "",
-      "teacher": "Д",
-      "raw": "геогр (Д) Петров",
-      "remote": true,
-      "time": "12.40-13.20"
-    },
-    {
-      "number": "7",
-      "subject": "физика",
-      "room": "",
-      "teacher": "Рукомойкин",
-      "raw": "физика Рукомойкин (Д)",
-      "remote": true,
-      "time": "13.20-13.50"
-    }
-  ],
-  "lesson_count": 7
+  "is_tomorrow": true,
+  "is_weekend": true,
+  "message": "Завтра суббота 🎉",
+  "updated": "15:30",
+  "lessons": [],
+  "lesson_count": 0
 }
