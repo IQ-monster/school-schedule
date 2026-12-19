@@ -3,10 +3,10 @@
   "date_iso": "2026-12-20",
   "day_name": "воскресенье",
   "class": "10 и",
-  "is_tomorrow": true,
+  "is_tomorrow": false,
   "is_weekend": true,
-  "message": "Завтра воскресенье 🎉",
-  "updated": "23:20",
+  "message": "Сегодня воскресенье 🎉",
+  "updated": "01:17",
   "lessons": [],
   "lesson_count": 0
 }
