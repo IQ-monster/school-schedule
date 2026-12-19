@@ -1,12 +1,12 @@
 {
-  "date": "суббота 19 декабря 2026 года",
-  "date_iso": "2026-12-19",
-  "day_name": "суббота",
+  "date": "воскресенье 20 декабря 2026 года",
+  "date_iso": "2026-12-20",
+  "day_name": "воскресенье",
   "class": "10 и",
-  "is_tomorrow": false,
+  "is_tomorrow": true,
   "is_weekend": true,
-  "message": "Сегодня суббота 🎉",
-  "updated": "13:27",
+  "message": "Завтра воскресенье 🎉",
+  "updated": "15:19",
   "lessons": [],
   "lesson_count": 0
 }
