@@ -6,7 +6,7 @@
   "is_tomorrow": true,
   "is_weekend": false,
   "message": "",
-  "updated": "15:21",
+  "updated": "17:25",
   "lessons": [
     {
       "number": "1",
@@ -38,9 +38,9 @@
     {
       "number": "4",
       "subject": "русск",
-      "room": "312",
+      "room": "307",
       "teacher": "Самоловова",
-      "raw": "русск 312 Самоловова",
+      "raw": "русск 307 Самоловова",
       "remote": false,
       "time": "10.40-11.20"
     },
