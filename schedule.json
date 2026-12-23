@@ -1,58 +1,49 @@
 {
-  "date": "среда 23 декабря 2026 года",
-  "date_iso": "2026-12-23",
-  "day_name": "среда",
+  "date": "четверг 24 декабря 2026 года",
+  "date_iso": "2026-12-24",
+  "day_name": "четверг",
   "class": "10 и",
-  "is_tomorrow": false,
+  "is_tomorrow": true,
   "is_weekend": false,
   "message": "",
-  "updated": "13:42",
+  "updated": "15:37",
   "lessons": [
     {
-      "number": "1",
-      "subject": "англ",
-      "room": "206 / 204",
-      "teacher": "англ / Петрова",
-      "raw": "англ 206 Муравьева/ 204 Петрова",
-      "remote": false,
-      "time": "8.00-8.40"
-    },
-    {
       "number": "2",
-      "subject": "англ",
-      "room": "206 / 204",
-      "teacher": "англ / Петрова",
-      "raw": "англ 206 Муравьева/ 204 Петрова",
+      "subject": "вероят",
+      "room": "211",
+      "teacher": "Пашкова",
+      "raw": "вероят 211 Пашкова",
       "remote": false,
-      "time": "8.50-9.30"
+      "time": "8.40-9.20"
     },
     {
       "number": "3",
-      "subject": "общест",
-      "room": "312",
-      "teacher": "Масакова",
-      "raw": "общест 312 Масакова",
-      "remote": false,
-      "time": "9.50-10.30"
-    },
-    {
-      "number": "4",
       "subject": "алгеб",
       "room": "211",
       "teacher": "Пашкова",
       "raw": "алгеб 211 Пашкова",
       "remote": false,
-      "time": "10.50-11.30"
+      "time": "9.40-10.20"
+    },
+    {
+      "number": "4",
+      "subject": "биолог",
+      "room": "208",
+      "teacher": "Марышева",
+      "raw": "биолог 208 Марышева",
+      "remote": false,
+      "time": "10.40-11.20"
     },
     {
       "number": "5",
-      "subject": "геомет",
-      "room": "211",
-      "teacher": "Пашкова",
-      "raw": "геомет 211 Пашкова",
+      "subject": "история",
+      "room": "102",
+      "teacher": "Масакова",
+      "raw": "история 102 Масакова",
       "remote": false,
-      "time": "11.50-12.30"
+      "time": "11.40-12.20"
     }
   ],
-  "lesson_count": 5
+  "lesson_count": 4
 }
