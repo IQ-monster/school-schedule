@@ -6,7 +6,7 @@
   "is_tomorrow": false,
   "is_weekend": false,
   "message": "",
-  "updated": "05:30",
+  "updated": "07:38",
   "lessons": [
     {
       "number": "1",
@@ -29,9 +29,9 @@
     {
       "number": "3",
       "subject": "физика",
-      "room": "202",
+      "room": "205",
       "teacher": "Рукомойкин",
-      "raw": "физика 202 Рукомойкин",
+      "raw": "физика 205 Рукомойкин",
       "remote": false,
       "time": "9.50-10.30"
     },
