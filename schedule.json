@@ -1,12 +1,76 @@
 {
-  "date": "воскресенье 27 декабря 2026 года",
-  "date_iso": "2026-12-27",
-  "day_name": "воскресенье",
+  "date": "понедельник 28 декабря 2026 года",
+  "date_iso": "2026-12-28",
+  "day_name": "понедельник",
   "class": "10 и",
-  "is_tomorrow": false,
-  "is_weekend": true,
-  "message": "Сегодня воскресенье 🎉",
-  "updated": "13:31",
-  "lessons": [],
-  "lesson_count": 0
+  "is_tomorrow": true,
+  "is_weekend": false,
+  "message": "",
+  "updated": "15:24",
+  "lessons": [
+    {
+      "number": "1",
+      "subject": "разг в ажн",
+      "room": "202",
+      "teacher": "Рукомойкин",
+      "raw": "разг в ажн 202 Рукомойкин",
+      "remote": false,
+      "time": "8.00-8.30"
+    },
+    {
+      "number": "2",
+      "subject": "физика",
+      "room": "202",
+      "teacher": "Рукомойкин",
+      "raw": "физика 202 Рукомойкин",
+      "remote": false,
+      "time": "8.40-9.10"
+    },
+    {
+      "number": "3",
+      "subject": "физика",
+      "room": "202",
+      "teacher": "Рукомойкин",
+      "raw": "физика 202 Рукомойкин",
+      "remote": false,
+      "time": "9.25-9.55"
+    },
+    {
+      "number": "4",
+      "subject": "ОБЗР",
+      "room": "207",
+      "teacher": "Боброва",
+      "raw": "ОБЗР 207 Боброва",
+      "remote": false,
+      "time": "10.10-10.40"
+    },
+    {
+      "number": "5",
+      "subject": "алгеб",
+      "room": "211",
+      "teacher": "Пашкова",
+      "raw": "алгеб 211 Пашкова",
+      "remote": false,
+      "time": "10.55-11.25"
+    },
+    {
+      "number": "6",
+      "subject": "информ",
+      "room": "203 / 306",
+      "teacher": "информ / Агеев",
+      "raw": "информ 203 Киреев/ 306 Агеев",
+      "remote": false,
+      "time": "11.35-12.05"
+    },
+    {
+      "number": "7",
+      "subject": "информ",
+      "room": "203 / 306",
+      "teacher": "информ / Агеев",
+      "raw": "информ 203 Киреев/ 306 Агеев",
+      "remote": false,
+      "time": "12.15- 12.45"
+    }
+  ],
+  "lesson_count": 7
 }
