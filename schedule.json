@@ -1,58 +1,22 @@
 {
-  "date": "вторник 29 декабря 2026 года",
-  "date_iso": "2026-12-29",
-  "day_name": "вторник",
+  "date": "среда 30 декабря 2026 года",
+  "date_iso": "2026-12-30",
+  "day_name": "среда",
   "class": "10 и",
-  "is_tomorrow": false,
+  "is_tomorrow": true,
   "is_weekend": false,
   "message": "",
-  "updated": "13:42",
+  "updated": "15:40",
   "lessons": [
     {
-      "number": "1",
-      "subject": "ин. Проект",
-      "room": "312",
-      "teacher": "Лыта",
-      "raw": "ин. Проект 312 Лыта",
-      "remote": false,
-      "time": "8.00-8.30"
-    },
-    {
       "number": "2",
-      "subject": "геом",
-      "room": "211",
-      "teacher": "Пашкова",
-      "raw": "геом 211 Пашкова",
+      "subject": "кл.час",
+      "room": "202",
+      "teacher": "Рукомойкин",
+      "raw": "кл.час 202 Рукомойкин",
       "remote": false,
-      "time": "8.40-9.10"
-    },
-    {
-      "number": "3",
-      "subject": "обществ",
-      "room": "102",
-      "teacher": "Масакова",
-      "raw": "обществ 102 Масакова",
-      "remote": false,
-      "time": "9.25-9.55"
-    },
-    {
-      "number": "4",
-      "subject": "алгеб",
-      "room": "211",
-      "teacher": "Пашкова",
-      "raw": "алгеб 211 Пашкова",
-      "remote": false,
-      "time": "10.10-10.40"
-    },
-    {
-      "number": "5",
-      "subject": "химия",
-      "room": "209",
-      "teacher": "Ожегова",
-      "raw": "химия 209 Ожегова",
-      "remote": false,
-      "time": "10.55-11.25"
+      "time": "9.00- 9.40"
     }
   ],
-  "lesson_count": 5
+  "lesson_count": 1
 }
